@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  qrcodegenerator:
+    build: .
+    ports:
+      - "4321:4321"
+    volumes:
+      - ./ressources:/usr/src/app/ressources
+      - ./certs:/usr/src/app/certs
+
